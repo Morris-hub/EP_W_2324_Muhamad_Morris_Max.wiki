@@ -1,13 +1,12 @@
-Turnierverwaltungs-Webanwendung für Universitätsveranstaltungen
+Eventverwaltungssystem 
 
-
-Einleitung
+Einleitung:
 Dieses Exposé präsentiert ein Projekt zur Entwicklung einer Webanwendung, die die Organisation von Turnieren und Events an unserer Universität verbessert. Die geplante Lösung wird auf Express.js basieren und eine benutzerfreundliche Plattform bieten, um Turniere effizient zu leiten und die Teilnehmer besser zu informieren.
 
-Zielsetzung
+Zielsetzung:
 Das Hauptziel dieses Projekts ist es, eine nutzerfreundliche Plattform zu schaffen, die die Organisation von Turnieren und Events an der Universität erleichtert. Wir möchten sicherstellen, dass Spieler effektiv über ihre Spieltermine und -gegner informiert werden, und gleichzeitig den Organisatoren die Möglichkeit bieten, Turniere reibungslos zu verwalten.
 
-Hintergrund
+Hintergrund:
 Die Universität veranstaltet regelmäßig Events wie Lan-Partys und Turniere. Die bisherige Organisation erfolgt oft manuell und kann zu Verwirrung und ineffizienten Abläufen führen. Diese Webanwendung soll diese Probleme angehen und den Organisatoren und Teilnehmern eine bessere Erfahrung bieten.
 
 Funktionalitäten:
@@ -23,7 +22,7 @@ Funktionalitäten:
 5. Anmledung: Turnierteilnehmer können sich über ein QR-Registrieren für ein Angebotenes Turnier anmelden. Registrierung findet nur einmalig statt.
 
 
-Administrationsbereich :
+Administrationsbereich:
 
 Die Software besetzt  ein Administrationsbereich: Dieser Bereich dient zur Verwaltung aller Turniere und Events.
 
@@ -42,7 +41,7 @@ Beispiel Turnier
 
 Eine Eventsystem-App für Esport-Turniere bietet nützliche Funktionen, um das Turniererlebnis zu optimieren. Mit dieser App können Spieler und Zuschauer das Turniergelände leicht erkunden, indem sie auf interaktive Pläne und Karten zugreifen, um Standorte zu finden. Die App bietet auch detaillierte Informationen zu jedem Team oder Spieler, darunter Teamprofile und Kontaktdaten. Sie erleichtert die Planung des Turnierbesuchs, indem sie den Zeitplan für Spiele und Matches anzeigt. Die App fördert das Networking und die Interaktion zwischen den Teilnehmern, indem sie Profile erstellt und In-App-Chats sowie soziale Funktionen ermöglicht. Um die Teilnehmer stets auf dem Laufenden zu halten, stellt die App Benachrichtigungen über wichtige Turnierankündigungen, Spielplanänderungen oder besondere Events bereit. Dadurch wird sichergestellt, dass die Teilnehmer stets über die neuesten Informationen verfügen, um das Beste aus ihrem Esport-Turniererlebnis herauszuholen.
 
-Beispiele Messe
+Beispiel Messe
 
 Mit dem Eventsystem können Besucher das Eventgelände leicht erkunden, indem sie auf interaktive Pläne und Karten zugreifen, um Standorte zu finden. Die App bietet auch detaillierte Informationen zu jedem Aussteller, darunter Unternehmensprofile und Kontaktdaten. Sie erleichtert die Planung des Eventbesuchs, indem sie den Zeitplan für Vorträge, Workshops und andere Veranstaltungen anzeigt. Die App fördert das Networking und die Interaktion zwischen den Teilnehmern, indem sie Profile erstellt und In-App-Chats sowie soziale Funktionen ermöglicht. Um die Teilnehmer stets auf dem Laufenden zu halten, stellt die App Benachrichtigungen über wichtige Eventankündigungen, Programmänderungen oder Sonderveranstaltungen bereit. Dadurch wird sichergestellt, dass die Teilnehmer stets über die neuesten Informationen verfügen, um das Beste aus ihrem Eventbesuch herauszuholen.
 
