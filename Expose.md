@@ -1,50 +1,28 @@
-Turnierverwaltungs-Webanwendung für Universitätsveranstaltungen
+# Smarte Parkplatzlösungen 
 
+## Einleitung:
 
-Einleitung
-Dieses Exposé präsentiert ein Projekt zur Entwicklung einer Webanwendung, die die Organisation von Turnieren und Events an unserer Universität verbessert. Die geplante Lösung wird auf Express.js basieren und eine benutzerfreundliche Plattform bieten, um Turniere effizient zu leiten und die Teilnehmer besser zu informieren.
+Die Suche nach einem Parkplatz ist für viele Menschen eine alltägliche Herausforderung, die nicht nur kostbare Zeit, sondern auch Nerven raubt. In urbanen Gebieten und Ballungszentren kann das Finden eines freien Parkplatzes zu einem regelrechten Albtraum werden. Dieses System beleuchtet die Problematik des Parkplatzmangels und präsentiert eine innovative Lösung: Smarte Parkplatzlösungen mit den Schwerpunkten Reservierung, Navigation und Verfügbarkeit.
 
-Zielsetzung
-Das Hauptziel dieses Projekts ist es, eine nutzerfreundliche Plattform zu schaffen, die die Organisation von Turnieren und Events an der Universität erleichtert. Wir möchten sicherstellen, dass Spieler effektiv über ihre Spieltermine und -gegner informiert werden, und gleichzeitig den Organisatoren die Möglichkeit bieten, Turniere reibungslos zu verwalten.
+## Fokus: Parkplatz, Parkhaus, Parkgarage
 
-Hintergrund
-Die Universität veranstaltet regelmäßig Events wie Lan-Partys und Turniere. Die bisherige Organisation erfolgt oft manuell und kann zu Verwirrung und ineffizienten Abläufen führen. Diese Webanwendung soll diese Probleme angehen und den Organisatoren und Teilnehmern eine bessere Erfahrung bieten.
+In diesem System stehen Parkplätze im Mittelpunkt, einschließlich Parkhäuser und Parkgaragen. Diese Orte sind von großer Bedeutung für Städte und Gemeinden, da sie einen entscheidenden Einfluss auf die Lebensqualität und den Verkehrsfluss haben. Die Verbesserung der Parkplatzverwaltung und -nutzung kann erheblich zur Entspannung der Verkehrssituation beitragen.
+Selling Point: Reservierung, Navigation, Verfügbarkeit
+Die zentralen Punkte unseres Konzepts sind Reservierung, Navigation und Verfügbarkeit. Reservierung:
+Das System ermöglicht es den Nutzern, einen Parkplatz im Voraus zu reservieren. Dies bedeutet, dass Sie sich nicht mehr im Wettlauf um freie Parkplätze befinden müssen. Mit einer einfachen App oder Plattform können Sie Ihren Parkplatz für eine bestimmte Zeit reservieren. Dies erhöht nicht nur die Bequemlichkeit, sondern reduziert auch den Stress, der oft mit der Parkplatzsuche verbunden ist.
 
-Funktionalitäten:
+## Navigation:
 
-1. Turniererstellung: Die Plattform ermöglicht es Organisatoren, Turniere und Events einfach zu erstellen und zu konfigurieren.
+Unsere intelligente Navigation führt die Fahrer zu einem verfügbaren Parkplatz. Anhand von Echtzeitdaten über Parkplatzbelegung und Verkehrslage wird der schnellste Weg zu einem freien Parkplatz berechnet. Dies spart Zeit und Kraftstoff und trägt zur Entlastung der Straßen bei.
 
-2. Spielerprofile: Teilnehmer können personalisierte Profile erstellen, auf denen ihre Punkte, Erfolge und Informationen angezeigt werden.
+## Verfügbarkeit:
 
-3. Turnierbenachrichtigungen: Die Anwendung sendet automatische Benachrichtigungen an Teilnehmer, um sie über Spieltermine, Gegner und Veranstaltungsänderungen zu informieren.
+Die Verfügbarkeitsanzeige informiert die Nutzer darüber, wann der nächste freie Parkplatz voraussichtlich verfügbar ist. Dies ermöglicht es den Fahrern, ihre Ankunft zu planen und nicht unnötig im Verkehr herumzufahren. Die Transparenz in Bezug auf die Parkplatzverfügbarkeit fördert eine effizientere Nutzung der vorhandenen Parkflächen.
 
-4. Turnierverwaltung: Organisatoren können den Turnierverlauf und die Teilnehmerliste leicht im Auge behalten, Ergebnisse eingeben und Ranglisten aktualisieren.
+## Zuweisung: Smarte Parkplatz Zuweisung
 
-5. Anmledung: Turnierteilnehmer können sich über ein QR-Registrieren für ein Angebotenes Turnier anmelden. Registrierung findet nur einmalig statt.
+Unsere Lösung basiert auf intelligenten Algorithmen und Sensoren, die die Parkplätze in Echtzeit überwachen. Dies ermöglicht eine effiziente Zuweisung von Parkplätzen, wodurch Leerstände minimiert und die Auslastung optimiert wird. Die Zeiten, in denen Fahrer endlose Runden um Parkhäuser drehen, werden dadurch vermieden.
 
+## Fazit:
 
-Administrationsbereich :
-
-Die Software besetzt  ein Administrationsbereich: Dieser Bereich dient zur Verwaltung aller Turniere und Events.
-
-
-
-Benutzer- und Turnierverwaltung: Administratoren können Benutzerkonten verwalten, einschließlich  des Hinzufügens ,  Aktualisierens  und  Löschens  von Profilen. Sie haben auch die Kontrolle über Turniere, einschließlich der Möglichkeit, Turniere  zu erstellen, zu bearbeiten und zu deaktivieren.
-
-
-Nutzen:
-- Effiziente Organisation von Turnieren und Events
-- Verbesserte Kommunikation mit den Teilnehmern
-- Steigerung der Beteiligung an Universitätsveranstaltungen
-
-
-
-Quellen : 
-
-
-https://kickertool.de/ 
-https://www.procup.de/main_de.htm
-https://dtfb.de/kickern/software
-https://www.meinspielplan.de/turnierplanung-kostenlos
-https://www.meinturnierplan.de/index.php
-https://tourneysoft.com/de/tennis-tournament-software
+Die Smarte Parkplatzlösung mit Schwerpunkten auf Reservierung, Navigation und Verfügbarkeit bietet eine Antwort auf das wachsende Problem des Parkplatzmangels in Städten und urbanen Gebieten. Mit dieser innovativen Technologie wird nicht nur der Alltag der Fahrer erleichtert, sondern auch der Verkehrsfluss und die Umweltqualität in den Städten verbessert. Die Zukunft der Parkplatzsuche ist smart und effizient.
