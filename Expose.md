@@ -34,4 +34,6 @@ Die Benachrichtigungsfunktion informiert die Nutzer über den Ablauf ihrer Parkp
 
 Die Smarte Parkplatzlösung mit Schwerpunkten auf Reservierung, Navigation und Verfügbarkeit bietet eine Antwort auf das wachsende Problem des Parkplatzmangels in Städten und urbanen Gebieten. Mit dieser innovativen Technologie wird nicht nur der Alltag der Fahrer erleichtert, sondern auch der Verkehrsfluss und die Umweltqualität in den Städten verbessert. Die Zukunft der Parkplatzsuche ist smart und effizient.
 
+## Domänenmodell
+
 ![Domainmodel](https://github.com/Morris-hub/EP_W_2324_Muhamad_Morris_Max/blob/main/Doma%CC%88nenmodell.jpeg)
